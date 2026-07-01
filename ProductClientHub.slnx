@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProductClientHub.API/ProductClientHub.API.csproj" Id="52624281-13b8-4510-b6f5-9f602611a7ab" />
+  <Project Path="ProductClientHub.Communication/ProductClientHub.Communication.csproj" Id="89ff162e-f120-4d17-827d-196c6386b591" />
+  <Project Path="ProductClientHub.Exceptions/ProductClientHub.Exceptions.csproj" Id="3b6b0d91-62b1-4d54-8c74-4618f9f28f7a" />
+</Solution>
